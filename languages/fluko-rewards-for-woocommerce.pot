@@ -1,0 +1,1885 @@
+# Copyright (C) 2026 Vitalii Hura
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Fluko Rewards for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/fluko-rewards-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-25T08:58:31+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: fluko-rewards-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: fluko-rewards-for-woocommerce.php
+msgid "Fluko Rewards for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: fluko-rewards-for-woocommerce.php
+msgid "https://github.com/vitaliihura/fluko-rewards-for-woocommerce-pb"
+msgstr ""
+
+#. Description of the plugin
+#: fluko-rewards-for-woocommerce.php
+msgid "Give customers bonuses for purchases, let them pay part of the next order with the balance, and sell gift cards."
+msgstr ""
+
+#. Author of the plugin
+#: fluko-rewards-for-woocommerce.php
+msgid "Vitalii Hura"
+msgstr ""
+
+#. Author URI of the plugin
+#: fluko-rewards-for-woocommerce.php
+msgid "https://vitaliihura.com"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:66
+msgid "You are not allowed to change this balance."
+msgstr ""
+
+#: src/Admin/AccountsTab.php:136
+msgid "The bonuses are added. The customer sees them in the account."
+msgstr ""
+
+#: src/Admin/AccountsTab.php:137
+msgid "The bonuses are taken off."
+msgstr ""
+
+#: src/Admin/AccountsTab.php:138
+#: src/Admin/CardsTab.php:125
+msgid "The balance matches the history again."
+msgstr ""
+
+#: src/Admin/AccountsTab.php:139
+msgid "Nothing has changed: enter an amount above zero, for example 5."
+msgstr ""
+
+#: src/Admin/AccountsTab.php:140
+msgid "Nothing has changed: write a reason, the customer will see it."
+msgstr ""
+
+#: src/Admin/AccountsTab.php:141
+msgid "Nothing has changed: the account holds less than you want to take off."
+msgstr ""
+
+#: src/Admin/AccountsTab.php:142
+msgid "The balance has changed since you opened this page. Look at the history and repeat the change if it is still needed."
+msgstr ""
+
+#: src/Admin/AccountsTab.php:143
+msgid "This customer does not exist any more."
+msgstr ""
+
+#: src/Admin/AccountsTab.php:200
+msgid "These balances do not match their history. Open an account to see the difference and correct it."
+msgstr ""
+
+#: src/Admin/AccountsTab.php:226
+#: src/Admin/SettingsPage.php:133
+msgid "Accounts"
+msgstr ""
+
+#. translators: %s: number of bonuses.
+#: src/Admin/AccountsTab.php:230
+#, php-format
+msgid "Customers can still use %s in total. To add bonuses to somebody who has none yet, find them with the search."
+msgstr ""
+
+#: src/Admin/AccountsTab.php:237
+msgid "Name, email or order number"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:240
+#: src/Admin/CardsTab.php:211
+msgid "Search"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:242
+#: src/Admin/CardsTab.php:213
+msgid "Clear"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:249
+msgid "No accounts yet. The first one appears when a customer completes an order."
+msgstr ""
+
+#: src/Admin/AccountsTab.php:250
+msgid "Nobody found. Guests have no account, so an order of a guest is not found either."
+msgstr ""
+
+#: src/Admin/AccountsTab.php:257
+#: src/Admin/AccountsTab.php:268
+msgid "Customer"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:258
+#: src/Admin/AccountsTab.php:269
+#: src/Admin/AccountsTab.php:340
+#: src/Admin/BalanceFiles.php:322
+#: src/Admin/BalanceFiles.php:332
+#: src/Admin/BalanceFiles.php:357
+#: src/Admin/BalanceFiles.php:365
+#: src/Admin/CardsTab.php:349
+#: src/Kernel/Admin/Diagnostics.php:213
+msgid "Email"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:259
+#: src/Admin/AccountsTab.php:270
+#: src/Admin/AccountsTab.php:330
+#: src/Admin/CardsTab.php:230
+#: src/Admin/CardsTab.php:246
+#: src/Admin/CardsTab.php:296
+#: src/Admin/UserScreens.php:77
+#: src/Infrastructure/Privacy/PersonalData.php:82
+#: src/Infrastructure/Privacy/PersonalData.php:115
+#: templates/account.php:33
+msgid "Balance"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:260
+#: src/Admin/AccountsTab.php:271
+msgid "Last change"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:271
+msgid "No changes yet"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:277
+#: src/Admin/CardsTab.php:252
+msgid "Previous"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:277
+#: src/Admin/CardsTab.php:252
+msgid "Next"
+msgstr ""
+
+#. translators: %d: number of customers.
+#: src/Admin/AccountsTab.php:282
+#, php-format
+msgid "Only the first %d customers are shown. Type more to narrow the search."
+msgstr ""
+
+#: src/Admin/AccountsTab.php:303
+#: src/Admin/BalanceFiles.php:201
+msgid "All accounts"
+msgstr ""
+
+#. translators: 1: balance, 2: what the history adds up to.
+#: src/Admin/AccountsTab.php:309
+#: src/Admin/CardsTab.php:273
+#, php-format
+msgid "The balance is %1$s, but the history below adds up to %2$s. Something other than the plugin has changed the database, for example a backup restored in part."
+msgstr ""
+
+#. translators: %s: number of bonuses.
+#. translators: %s: sum of money.
+#: src/Admin/AccountsTab.php:319
+#: src/Admin/CardsTab.php:280
+#, php-format
+msgid "Set the balance to %s"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:333
+#: src/Infrastructure/Privacy/PersonalData.php:85
+msgid "Expires"
+msgstr ""
+
+#. translators: 1: number, 2: date.
+#: src/Admin/AccountsTab.php:336
+#: src/Infrastructure/Privacy/PersonalData.php:85
+#, php-format
+msgid "%1$s after %2$s"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:344
+msgid "The customer had already used the bonuses when they were taken back, for example after a return. The next purchases will cover it, no money is owed."
+msgstr ""
+
+#: src/Admin/AccountsTab.php:347
+msgid "Orders"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:349
+msgid "Profile"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:356
+#: templates/account.php:56
+msgid "On the way"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:360
+#: src/Admin/AccountsTab.php:368
+#: templates/account.php:60
+#: templates/account.php:68
+msgid "Order"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:361
+#: src/Admin/AccountsTab.php:369
+#: templates/account.php:61
+#: templates/account.php:69
+msgid "Available"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:362
+#: src/Admin/AccountsTab.php:370
+#: src/Admin/AccountsTab.php:388
+#: src/Admin/AccountsTab.php:408
+#: src/Admin/AccountsTab.php:440
+#: src/Admin/BalanceFiles.php:324
+#: src/Admin/BalanceFiles.php:334
+#: src/Admin/CardsTab.php:326
+#: src/Admin/CardsTab.php:335
+#: src/Infrastructure/Privacy/PersonalData.php:95
+#: templates/account.php:62
+#: templates/account.php:70
+#: templates/account.php:84
+#: templates/account.php:98
+#: templates/emails/fluko-rewards.php:46
+msgid "Amount"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:379
+#: src/Admin/CardsTab.php:320
+#: templates/account.php:78
+msgid "History"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:381
+msgid "No changes yet."
+msgstr ""
+
+#: src/Admin/AccountsTab.php:386
+#: src/Admin/AccountsTab.php:395
+#: src/Admin/CardsTab.php:324
+#: src/Admin/CardsTab.php:333
+#: src/Infrastructure/Privacy/PersonalData.php:93
+#: templates/account.php:82
+#: templates/account.php:90
+msgid "Date"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:387
+#: src/Admin/AccountsTab.php:396
+#: src/Admin/AccountsTab.php:444
+#: src/Admin/BalanceFiles.php:235
+#: src/Admin/BalanceFiles.php:282
+#: src/Admin/CardsTab.php:325
+#: src/Admin/CardsTab.php:334
+#: src/Infrastructure/Privacy/PersonalData.php:94
+#: templates/account.php:83
+#: templates/account.php:91
+msgid "Reason"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:389
+#: src/Admin/AccountsTab.php:409
+#: src/Admin/BalanceFiles.php:325
+#: src/Admin/BalanceFiles.php:335
+msgid "Balance after"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:415
+#: src/Kernel/Admin/Diagnostics.php:381
+#: templates/account.php:106
+msgid "Newer"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:415
+#: src/Kernel/Admin/Diagnostics.php:384
+#: templates/account.php:109
+msgid "Older"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:428
+msgid "Change the balance"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:435
+msgid "What to do"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:436
+msgid "Add"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:437
+msgid "Take off"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:446
+msgid "The customer sees it in the history, for example: Sorry for the late delivery."
+msgstr ""
+
+#: src/Admin/AccountsTab.php:450
+#: src/Kernel/Admin/Diagnostics.php:121
+#: src/Kernel/Admin/Diagnostics.php:219
+msgid "Save"
+msgstr ""
+
+#: src/Admin/AccountsTab.php:468
+msgid "Deleted user"
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:51
+msgid "You are not allowed to change balances."
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:152
+msgid "The file did not arrive. Choose a CSV file up to 2 MB and try again."
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:153
+msgid "Write a reason, the customers will see it."
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:154
+msgid "This is not a table the plugin can read. Save it as CSV with the columns email and balance."
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:155
+msgid "There are no customers in this file."
+msgstr ""
+
+#. translators: %s: number of lines.
+#: src/Admin/BalanceFiles.php:157
+#, php-format
+msgid "The file is too long. Split it into parts of up to %s lines."
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:158
+msgid "Another file is being applied right now. Wait until it is finished."
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:159
+msgid "This check is out of date. Look at the current one or load the file again."
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:167
+msgid "No customer with this email"
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:168
+msgid "Not a number, or zero. Write a thousand as 1000"
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:169
+msgid "The customer is in the file twice, the first line counts"
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:170
+msgid "Already applied earlier with the same reason"
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:171
+msgid "The account holds less than you want to take off"
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:182
+msgid "Balances in a file"
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:183
+msgid "Download all balances as CSV for a spreadsheet, or move them to another shop."
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:185
+#: src/Kernel/Admin/Diagnostics.php:440
+msgid "Download"
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:186
+#: src/Admin/BalanceFiles.php:223
+msgid "Load a file"
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:224
+msgid "The numbers are added to the balances, a number with a minus is taken off. You will see a check first, nothing changes before you confirm it. The same file loaded again with the same reason changes nothing."
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:230
+msgid "CSV file"
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:232
+msgid "Two columns: email and balance. Other columns are ignored. The customers must have accounts in the shop already."
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:237
+msgid "The customers see it in the history, for example: Balance from the old shop. No emails are sent."
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:241
+msgid "Check the file"
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:246
+msgid "How the file looks"
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:270
+msgid "Check of the file"
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:272
+msgid "Customers"
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:274
+msgid "Added in total"
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:277
+msgid "Taken off in total"
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:280
+#: src/Admin/BalanceFiles.php:352
+msgid "Lines left out"
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:291
+msgid "Change the balances"
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:293
+msgid "Cancel"
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:318
+msgid "What will change"
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:323
+#: src/Admin/BalanceFiles.php:333
+msgid "Now"
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:356
+#: src/Admin/BalanceFiles.php:364
+msgid "Line"
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:358
+#: src/Admin/BalanceFiles.php:366
+msgid "Why"
+msgstr ""
+
+#. translators: %s: number of lines.
+#: src/Admin/BalanceFiles.php:380
+#, php-format
+msgid "And %s more line."
+msgid_plural "And %s more lines."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of changed balances, 2: number of all.
+#: src/Admin/BalanceFiles.php:395
+#, php-format
+msgid "%1$s of %2$s balances are changed, the rest goes on in the background. You can leave this page."
+msgstr ""
+
+#: src/Admin/BalanceFiles.php:397
+msgid "Refresh"
+msgstr ""
+
+#. translators: %s: number of changed balances.
+#: src/Admin/BalanceFiles.php:404
+#, php-format
+msgid "The file is applied, %s balance is changed."
+msgid_plural "The file is applied, %s balances are changed."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of lines.
+#: src/Admin/BalanceFiles.php:408
+#, php-format
+msgid "%s line was not applied, the account had changed after the check. Load the same file again to see it."
+msgid_plural "%s lines were not applied, the accounts had changed after the check. Load the same file again to see them."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/CardsTab.php:70
+msgid "You are not allowed to change this card."
+msgstr ""
+
+#: src/Admin/CardsTab.php:123
+msgid "The card is blocked. Nobody can pay with it until you unblock it."
+msgstr ""
+
+#: src/Admin/CardsTab.php:124
+msgid "The card works again."
+msgstr ""
+
+#: src/Admin/CardsTab.php:126
+msgid "The email with the code is sent."
+msgstr ""
+
+#: src/Admin/CardsTab.php:127
+msgid "The email was not sent. Check that the gift card email is turned on in WooCommerce and that the site can send emails."
+msgstr ""
+
+#: src/Admin/CardsTab.php:128
+msgid "Nothing has changed: check the email address."
+msgstr ""
+
+#: src/Admin/CardsTab.php:129
+msgid "There is no such card."
+msgstr ""
+
+#: src/Admin/CardsTab.php:173
+msgid "These balances do not match their history. Open a card to see the difference and correct it."
+msgstr ""
+
+#: src/Admin/CardsTab.php:195
+#: src/Admin/SettingsPage.php:134
+#: src/Admin/SettingsPage.php:264
+#: src/Infrastructure/Privacy/PersonalData.php:51
+#: src/Infrastructure/Privacy/PersonalData.php:57
+#: src/Infrastructure/Privacy/PersonalData.php:282
+#: templates/bought-cards.php:20
+msgid "Gift cards"
+msgstr ""
+
+#. translators: %s: sum of money.
+#: src/Admin/CardsTab.php:200
+#, php-format
+msgid "Can still be spent in total: %s"
+msgstr ""
+
+#: src/Admin/CardsTab.php:208
+msgid "End of the code, email or order number"
+msgstr ""
+
+#: src/Admin/CardsTab.php:220
+msgid "No gift cards sold yet. To sell one, add a product and tick \"Gift card\" next to its type."
+msgstr ""
+
+#: src/Admin/CardsTab.php:221
+msgid "No such cards found."
+msgstr ""
+
+#: src/Admin/CardsTab.php:228
+#: src/Admin/CardsTab.php:237
+#: src/Infrastructure/Privacy/PersonalData.php:114
+msgid "Card"
+msgstr ""
+
+#: src/Admin/CardsTab.php:229
+#: src/Admin/CardsTab.php:245
+#: src/Admin/CardsTab.php:306
+#: src/Infrastructure/Cards/CardProduct.php:210
+#: src/Infrastructure/Privacy/PersonalData.php:117
+msgid "Recipient"
+msgstr ""
+
+#: src/Admin/CardsTab.php:231
+#: src/Admin/CardsTab.php:247
+#: src/Admin/CardsTab.php:312
+#: src/Admin/CardsTab.php:388
+#: src/Infrastructure/Privacy/PersonalData.php:116
+msgid "Sold"
+msgstr ""
+
+#: src/Admin/CardsTab.php:241
+#: src/Admin/CardsTab.php:301
+msgid "Blocked"
+msgstr ""
+
+#: src/Admin/CardsTab.php:267
+msgid "All gift cards"
+msgstr ""
+
+#. translators: %s: end of the card code.
+#: src/Admin/CardsTab.php:292
+#: src/Infrastructure/Orders/OrderCards.php:357
+#, php-format
+msgid "Gift card %s"
+msgstr ""
+
+#: src/Admin/CardsTab.php:298
+#: src/Kernel/Admin/Diagnostics.php:110
+msgid "Status"
+msgstr ""
+
+#: src/Admin/CardsTab.php:303
+msgid "Works"
+msgstr ""
+
+#: src/Admin/CardsTab.php:309
+#: src/Infrastructure/Cards/CardProduct.php:211
+#: src/Infrastructure/Privacy/PersonalData.php:119
+#: src/Kernel/Admin/Diagnostics.php:356
+#: src/Kernel/Admin/Diagnostics.php:365
+msgid "Message"
+msgstr ""
+
+#: src/Admin/CardsTab.php:316
+msgid "The money for this card went back to the buyer, but the card had already paid for another order. Check that order, the store has lost this sum."
+msgstr ""
+
+#: src/Admin/CardsTab.php:344
+msgid "Send the code again"
+msgstr ""
+
+#: src/Admin/CardsTab.php:354
+msgid "Send"
+msgstr ""
+
+#: src/Admin/CardsTab.php:358
+msgid "Only a card that works and has money on it can be sent."
+msgstr ""
+
+#: src/Admin/CardsTab.php:362
+msgid "Unblock the card"
+msgstr ""
+
+#: src/Admin/CardsTab.php:362
+msgid "Block the card"
+msgstr ""
+
+#: src/Admin/CardsTab.php:363
+msgid "The balance is as it was, the customer can pay with the card again right away."
+msgstr ""
+
+#: src/Admin/CardsTab.php:363
+msgid "Block a card when its code was stolen. The money stays on it, and orders already paid with it do not change."
+msgstr ""
+
+#: src/Admin/CardsTab.php:366
+msgid "Unblock"
+msgstr ""
+
+#: src/Admin/CardsTab.php:366
+msgid "Block"
+msgstr ""
+
+#: src/Admin/CardsTab.php:389
+msgid "Card returned"
+msgstr ""
+
+#: src/Admin/CardsTab.php:390
+msgid "Paid for an order"
+msgstr ""
+
+#: src/Admin/CardsTab.php:391
+msgid "Came back from an order"
+msgstr ""
+
+#: src/Admin/OrderBox.php:77
+msgid "Gift cards sold"
+msgstr ""
+
+#: src/Admin/OrderBox.php:78
+msgid "Paid with gift cards"
+msgstr ""
+
+#: src/Admin/OrderBox.php:95
+msgid "For this order"
+msgstr ""
+
+#: src/Admin/OrderBox.php:98
+msgid "Paid with bonuses"
+msgstr ""
+
+#: src/Admin/OrderBox.php:99
+msgid "Given back"
+msgstr ""
+
+#: src/Admin/OrderBox.php:102
+msgid "Balance now"
+msgstr ""
+
+#: src/Admin/OrderBox.php:134
+msgid "Nothing, the order has no customer account"
+msgstr ""
+
+#: src/Admin/OrderBox.php:141
+#: src/Admin/RuleFields.php:231
+msgid "Nothing"
+msgstr ""
+
+#: src/Admin/OrderBox.php:147
+msgid "waits for the order to be completed"
+msgstr ""
+
+#. translators: %s: date.
+#: src/Admin/OrderBox.php:149
+#, php-format
+msgid "available on %s"
+msgstr ""
+
+#: src/Admin/Pager.php:27
+msgid "Pages"
+msgstr ""
+
+#. translators: 1: first row on the page, 2: last row on the page, 3: number of rows.
+#: src/Admin/Pager.php:31
+#, php-format
+msgid "%1$d to %2$d of %3$s"
+msgstr ""
+
+#: src/Admin/RuleFields.php:57
+msgid "As set for the category or the shop"
+msgstr ""
+
+#: src/Admin/RuleFields.php:71
+msgid "Same as the product"
+msgstr ""
+
+#: src/Admin/RuleFields.php:127
+msgid "As set for the parent category or the shop"
+msgstr ""
+
+#: src/Admin/RuleFields.php:136
+msgid "Works for subcategories too. A product with a rule of its own keeps it, a product in several categories gets the best offer."
+msgstr ""
+
+#. translators: %s: product name.
+#: src/Admin/RuleFields.php:165
+#, php-format
+msgid "The bonus rule of \"%s\" was not changed: enter a number, for example 5."
+msgstr ""
+
+#. translators: %s: the name of the bonuses, for example "Bonuses" or "Cashback".
+#: src/Admin/RuleFields.php:214
+#, php-format
+msgid "%s for a purchase"
+msgstr ""
+
+#: src/Admin/RuleFields.php:219
+msgid "Percent or amount"
+msgstr ""
+
+#. translators: %s: number of bonuses.
+#: src/Admin/RuleFields.php:229
+#: src/Admin/SettingsPage.php:224
+msgid "Percent of the price paid"
+msgstr ""
+
+#: src/Admin/RuleFields.php:230
+msgid "Fixed amount for each piece"
+msgstr ""
+
+#: src/Admin/Settings.php:91
+#: src/Admin/SettingsPage.php:215
+#: src/Infrastructure/Privacy/PersonalData.php:50
+#: src/Infrastructure/Privacy/PersonalData.php:56
+msgid "Bonuses"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:77
+#: src/Admin/SettingsPage.php:132
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:126
+msgid "You are not allowed to open this page."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:135
+msgid "Diagnostics"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:148
+msgid "Rewards"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:149
+msgid "Bonuses for purchases that pay for the next order"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:153
+#: src/Kernel/Health/SiteHealth.php:129
+msgid "Safe mode"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:155
+msgid "Turned on"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:157
+msgid "Turned off"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:163
+msgid "Plugin sections"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:198
+msgid "Saved."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:204
+msgid "days"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:210
+msgid "General"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:211
+msgid "Bonuses are on"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:211
+msgid "Customers get them for purchases and pay with them."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:213
+msgid "Name"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:216
+msgid "What customers see: Points, Cashback, Coins."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:221
+msgid "For a purchase"
+msgstr ""
+
+#. translators: %s: number of bonuses.
+#: src/Admin/SettingsPage.php:224
+#, php-format
+msgid "A jacket for 500 brings %s. Delivery and discounts do not count. A product or a category can have its own rule."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:225
+msgid "Wait after the order is completed"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:225
+msgid "Covers the time for returns, for example 14. With 0 the bonuses come at once."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:230
+msgid "Paying with bonuses"
+msgstr ""
+
+#. translators: %s: number of bonuses.
+#: src/Admin/SettingsPage.php:233
+msgid "Most of an order to pay with bonuses"
+msgstr ""
+
+#. translators: %s: number of bonuses.
+#: src/Admin/SettingsPage.php:233
+#, php-format
+msgid "An order for 500 takes up to %s. Delivery is always paid with money."
+msgstr ""
+
+#. translators: %s: currency code, for example EUR.
+#: src/Admin/SettingsPage.php:238
+#, php-format
+msgid "One bonus is worth 1 %s. Orders in other currencies neither bring nor take bonuses."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:244
+msgid "Expiry"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:246
+msgid "Bonuses can be used for"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:246
+msgid "With 0 they do not expire. A change counts for new bonuses only."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:247
+msgid "Remind the customer before the end"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:247
+msgid "Never earlier than in the middle of the term. 0 sends no reminder."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:250
+msgid "The texts of the emails are in the WooCommerce settings."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:251
+msgid "Open the emails"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:256
+msgid "Without a purchase"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:258
+#: src/Infrastructure/Orders/Statement.php:100
+msgid "For a new account"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:258
+msgid "Once, when customers register themselves. 0 turns it off."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:259
+msgid "For a review"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:259
+msgid "Once per bought product, whatever the rating. Visitors see a note that the review was rewarded, the law asks for it in many countries. 0 turns it off."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:265
+msgid "Sell gift cards and accept them as payment"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:265
+msgid "When this is off, cards already sold cannot be used."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:266
+msgid "To sell a card, add a product and tick \"Gift card\" next to its type. The price is what the card holds. The recipient gets a code by email once the order is paid."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:268
+msgid "Tax: ask your accountant before you turn this on"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:269
+msgid "A card is sold without tax, and the order paid with it is taxed in full. This suits cards for products with different tax rates or for buyers in different countries. If everything you sell has one rate and stays in one country, the EU rules want the tax when the card is sold, and the plugin does not do that."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:274
+msgid "Data"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:275
+msgid "Delete everything together with the plugin"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:275
+msgid "Accounts, gift cards, rules, settings and logs. While this is off, nothing your customers have earned is lost by mistake."
+msgstr ""
+
+#. translators: %d: number of changed fields.
+#: src/Admin/SettingsPage.php:281
+#: src/Admin/SettingsPage.php:282
+msgid "All changes saved"
+msgstr ""
+
+#. translators: %d: number of changed fields.
+#: src/Admin/SettingsPage.php:282
+#, php-format
+msgid "Unsaved changes: %d"
+msgstr ""
+
+#. translators: %d: number of changed fields.
+#: src/Admin/SettingsPage.php:283
+msgid "Save changes"
+msgstr ""
+
+#. translators: 1: number, 2: date.
+#: src/Admin/UserScreens.php:81
+#, php-format
+msgid "Expires: %1$s after %2$s"
+msgstr ""
+
+#: src/Admin/UserScreens.php:83
+msgid "See the history or change the balance"
+msgstr ""
+
+#: src/Api/StatusController.php:54
+msgid "The status could not be read."
+msgstr ""
+
+#. translators: 1: number, for example "1.00", 2: the same in the shop currency, for example "$1.00".
+#: src/Frontend/AccountPage.php:125
+#, php-format
+msgid "%1$s on this balance pays for %2$s of the products in an order."
+msgstr ""
+
+#. translators: 1: number, for example "1.00", 2: the same in the shop currency, for example "$1.00", 3: percent, for example "30".
+#: src/Frontend/AccountPage.php:130
+#, php-format
+msgid "%1$s on this balance pays for %2$s. It can cover up to %3$s%% of the products in an order."
+msgstr ""
+
+#. translators: %s: currency code, for example "EUR".
+#: src/Frontend/AccountPage.php:144
+#, php-format
+msgid "It works for orders in %s only."
+msgstr ""
+
+#. translators: %d: number of days.
+#: src/Frontend/AccountPage.php:154
+#, php-format
+msgid "Every new sum can be used for %d day."
+msgid_plural "Every new sum can be used for %d days."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number, 2: date.
+#: src/Frontend/AccountPage.php:163
+#, php-format
+msgid "Use %1$s until %2$s"
+msgstr ""
+
+#. translators: %s: number with a plus sign, for example "+2.00".
+#: src/Frontend/AccountPage.php:172
+#, php-format
+msgid "A review of a product you have received brings %s, whatever your rating is."
+msgstr ""
+
+#: src/Frontend/EarnInfo.php:58
+msgid "Credited to customers with an account."
+msgstr ""
+
+#. translators: %s: number with a plus sign, for example "+5.00".
+#: src/Frontend/EarnInfo.php:61
+#, php-format
+msgid "Credited to customers with an account. A new account brings %s more."
+msgstr ""
+
+#: src/Frontend/EarnInfo.php:66
+msgid "Log in or register"
+msgstr ""
+
+#: src/Frontend/EarnInfo.php:67
+msgid "Log in"
+msgstr ""
+
+#. translators: %s: the name of the bonuses, for example "Bonuses" or "Cashback".
+#: src/Frontend/EarnInfo.php:164
+#, php-format
+msgid "%s for this order"
+msgstr ""
+
+#. translators: 1: the name of the bonuses, for example "Bonuses" or "Cashback", 2: number.
+#: src/Frontend/EarnInfo.php:176
+#, php-format
+msgid "%1$s for this product: up to +%2$s"
+msgstr ""
+
+#. translators: 1: the name of the bonuses, for example "Bonuses" or "Cashback", 2: number.
+#: src/Frontend/EarnInfo.php:178
+#, php-format
+msgid "%1$s for this product: +%2$s"
+msgstr ""
+
+#. translators: 1: the name of the bonuses, for example "Bonuses" or "Cashback", 2: number.
+#: src/Frontend/EventInfo.php:47
+#, php-format
+msgid "%1$s for a new account: +%2$s"
+msgstr ""
+
+#. translators: 1: the name of the bonuses, for example "Bonuses" or "Cashback", 2: number.
+#: src/Frontend/EventInfo.php:60
+#, php-format
+msgid "%1$s for your review: +%2$s. Any rating counts, good or bad. You get them when the review is published."
+msgstr ""
+
+#: src/Frontend/EventInfo.php:84
+msgid "The store gave the author bonuses for this review. They do not depend on the rating."
+msgstr ""
+
+#: src/Frontend/SpendField.php:153
+msgid "The page is out of date. Please reload it and try again."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: src/Frontend/TemplateCopies.php:75
+#, php-format
+msgid "%s: templates from the theme"
+msgstr ""
+
+#. translators: 1: version of the copy, 2: version of the plugin template.
+#: src/Frontend/TemplateCopies.php:90
+#, php-format
+msgid "Version %1$s is out of date, the plugin has %2$s. Copy the template again and repeat your changes."
+msgstr ""
+
+#: src/Infrastructure/Cards/CardPayment.php:52
+msgid "There is no card with this code. Check it and try again."
+msgstr ""
+
+#: src/Infrastructure/Cards/CardPayment.php:54
+msgid "This card is already used here."
+msgstr ""
+
+#: src/Infrastructure/Cards/CardPayment.php:56
+msgid "This card cannot be used here. Please contact the store."
+msgstr ""
+
+#: src/Infrastructure/Cards/CardPayment.php:58
+msgid "Nothing is left on this card."
+msgstr ""
+
+#: src/Infrastructure/Cards/CardPayment.php:60
+msgid "No more cards can be added to one order."
+msgstr ""
+
+#: src/Infrastructure/Cards/CardPayment.php:64
+msgid "The card is applied."
+msgstr ""
+
+#: src/Infrastructure/Cards/CardPayment.php:65
+msgid "Your other cards already pay for everything a card can pay for."
+msgstr ""
+
+#: src/Infrastructure/Cards/CardPayment.php:73
+msgid "The card is removed."
+msgstr ""
+
+#: src/Infrastructure/Cards/CardProduct.php:102
+#: src/Infrastructure/Mail/CardEmail.php:30
+#: src/Infrastructure/Privacy/PersonalData.php:136
+msgid "Gift card"
+msgstr ""
+
+#: src/Infrastructure/Cards/CardProduct.php:103
+msgid "The buyer gets a code by email. The card holds what was paid for it."
+msgstr ""
+
+#: src/Infrastructure/Cards/CardProduct.php:142
+msgid "Check the email address of the recipient."
+msgstr ""
+
+#: src/Infrastructure/Cart/CheckoutBonuses.php:77
+msgid "The sum from your account has already gone to another order. The total has been updated, please check it and try again."
+msgstr ""
+
+#: src/Infrastructure/Cart/CheckoutBonuses.php:80
+msgid "The money on your gift card has already gone to another order. The total has been updated, please check it and try again."
+msgstr ""
+
+#: src/Infrastructure/Cart/CheckoutBonuses.php:83
+msgid "Your bonuses or gift card could not be used right now. Please try again."
+msgstr ""
+
+#: src/Infrastructure/Cart/SpendOffer.php:61
+msgid "Enter how much to use, for example 5."
+msgstr ""
+
+#: src/Infrastructure/Cart/SpendOffer.php:72
+msgid "Nothing from your account is used on this order."
+msgstr ""
+
+#: src/Infrastructure/Cart/SpendOffer.php:75
+msgid "Nothing from your account can be used on this order."
+msgstr ""
+
+#: src/Infrastructure/Cart/SpendOffer.php:77
+msgid "Applied to this order."
+msgstr ""
+
+#. translators: %s: number of bonuses.
+#: src/Infrastructure/Cart/SpendOffer.php:80
+#, php-format
+msgid "Your account has only %s, all of it is applied."
+msgstr ""
+
+#. translators: %s: number of bonuses.
+#: src/Infrastructure/Cart/SpendOffer.php:83
+#, php-format
+msgid "No more than %s can be used on this order, this sum is applied."
+msgstr ""
+
+#. translators: %s: number.
+#: src/Infrastructure/Mail/AccountEmail.php:85
+#, php-format
+msgid "Your balance: %s"
+msgstr ""
+
+#: src/Infrastructure/Mail/CardEmail.php:31
+msgid "Brings the code of a gift card to its recipient once the order is paid."
+msgstr ""
+
+#: src/Infrastructure/Mail/CardEmail.php:41
+msgid "Happy birthday!"
+msgstr ""
+
+#: src/Infrastructure/Mail/CardEmail.php:75
+msgid "Your gift card at {site_title}: {amount}"
+msgstr ""
+
+#: src/Infrastructure/Mail/CardEmail.php:80
+msgid "Your gift card: {amount}"
+msgstr ""
+
+#: src/Infrastructure/Mail/CreditedEmail.php:21
+msgid "Bonuses added"
+msgstr ""
+
+#: src/Infrastructure/Mail/CreditedEmail.php:22
+msgid "Sent to the customer when an order or a review has brought bonuses, or when the store has added them by hand."
+msgstr ""
+
+#. translators: %s: date.
+#: src/Infrastructure/Mail/CreditedEmail.php:47
+#, php-format
+msgid "Use this sum until %s."
+msgstr ""
+
+#: src/Infrastructure/Mail/CreditedEmail.php:56
+msgid "{bonuses} at {site_title}: {amount}"
+msgstr ""
+
+#: src/Infrastructure/Mail/CreditedEmail.php:61
+msgid "{bonuses}: {amount}"
+msgstr ""
+
+#: src/Infrastructure/Mail/ExpiringEmail.php:21
+msgid "Bonuses expire soon"
+msgstr ""
+
+#: src/Infrastructure/Mail/ExpiringEmail.php:22
+msgid "Sent to the customer before bonuses expire, if they have a term in the settings of Fluko Rewards."
+msgstr ""
+
+#: src/Infrastructure/Mail/ExpiringEmail.php:46
+msgid "A part of your balance has to be used in time:"
+msgstr ""
+
+#: src/Infrastructure/Mail/ExpiringEmail.php:57
+msgid "{bonuses} at {site_title}: use {amount} until {date}"
+msgstr ""
+
+#: src/Infrastructure/Mail/ExpiringEmail.php:62
+msgid "{bonuses}: use {amount} until {date}"
+msgstr ""
+
+#: src/Infrastructure/Orders/OrderCards.php:71
+#: src/Infrastructure/Orders/OrderCards.php:342
+msgid "Returned to the gift card"
+msgstr ""
+
+#. translators: 1: end of the card code, 2: sum.
+#: src/Infrastructure/Orders/OrderCards.php:270
+#, php-format
+msgid "Paid with gift card %1$s: %2$s"
+msgstr ""
+
+#. translators: 1: end of the card code, 2: sum.
+#: src/Infrastructure/Orders/OrderCards.php:272
+#, php-format
+msgid "Returned to gift card %1$s: %2$s"
+msgstr ""
+
+#: src/Infrastructure/Orders/OrderCards.php:390
+msgid "Can go back to the gift card"
+msgstr ""
+
+#: src/Infrastructure/Orders/OrderCards.php:392
+msgid "Refund the full price of the returned products. Money goes back first, the rest returns to the card."
+msgstr ""
+
+#: src/Infrastructure/Orders/Statement.php:55
+msgid "When the order is completed"
+msgstr ""
+
+#. translators: %d: number of days.
+#: src/Infrastructure/Orders/Statement.php:57
+#, php-format
+msgid "%d day after the order is completed"
+msgid_plural "%d days after the order is completed"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: order number.
+#: src/Infrastructure/Orders/Statement.php:78
+#, php-format
+msgid "For order #%s"
+msgstr ""
+
+#. translators: %s: order number.
+#: src/Infrastructure/Orders/Statement.php:95
+#, php-format
+msgid "Taken back after a return or a change in order #%s"
+msgstr ""
+
+#. translators: %s: order number.
+#: src/Infrastructure/Orders/Statement.php:97
+#, php-format
+msgid "Given back from order #%s"
+msgstr ""
+
+#. translators: %s: order number.
+#: src/Infrastructure/Orders/Statement.php:99
+#, php-format
+msgid "Used on order #%s"
+msgstr ""
+
+#. translators: %s: product name.
+#: src/Infrastructure/Orders/Statement.php:102
+#, php-format
+msgid "For a review of %s"
+msgstr ""
+
+#. translators: %s: product name.
+#: src/Infrastructure/Orders/Statement.php:104
+#, php-format
+msgid "Taken back, the review of %s is no longer published"
+msgstr ""
+
+#: src/Infrastructure/Orders/Statement.php:105
+msgid "Correction: this part had already expired"
+msgstr ""
+
+#. translators: %s: order number.
+#: src/Infrastructure/Orders/Statement.php:107
+#, php-format
+msgid "Expired, from order #%s"
+msgstr ""
+
+#: src/Infrastructure/Orders/Statement.php:108
+msgid "Expired"
+msgstr ""
+
+#: src/Infrastructure/Orders/Statement.php:110
+msgid "Added by the store"
+msgstr ""
+
+#: src/Infrastructure/Orders/Statement.php:111
+msgid "Taken off by the store"
+msgstr ""
+
+#: src/Infrastructure/Privacy/PersonalData.php:118
+msgid "From"
+msgstr ""
+
+#: src/Infrastructure/Privacy/PersonalData.php:160
+msgid "The bonuses of the customer are kept together with the orders. They go when the user is deleted, or when the orders are erased as well, see WooCommerce, Settings, Accounts & Privacy."
+msgstr ""
+
+#: src/Infrastructure/Privacy/PersonalData.php:166
+msgid "The bonus account is in use right now. Try again in a minute."
+msgstr ""
+
+#. translators: %s: order number.
+#: src/Infrastructure/Privacy/PersonalData.php:205
+#, php-format
+msgid "The address of the gift card from order #%s is kept with the order."
+msgstr ""
+
+#: src/Infrastructure/Privacy/PersonalData.php:284
+msgid "The balance and every change of it."
+msgstr ""
+
+#: src/Infrastructure/Privacy/PersonalData.php:285
+msgid "Gift cards sent to this address."
+msgstr ""
+
+#: src/Infrastructure/Privacy/PersonalData.php:312
+msgid "For customers with an account the store keeps a bonus balance and its history: the date, the amount and the reason of each change, with the number of the order or the name of the reviewed product. It is deleted together with the account."
+msgstr ""
+
+#: src/Infrastructure/Privacy/PersonalData.php:313
+msgid "For a gift card the store keeps the email address of the recipient, the name of the buyer and the message, so it can send the code. They are removed on request or together with the personal data of the order. The card keeps working without them."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:90
+msgid "There is no log for this day."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:115
+msgid "Logging and alerts"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:116
+msgid "Errors and warnings are always logged. Debug logging also records successful steps and switches itself off."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:126
+#: src/Kernel/Admin/Diagnostics.php:228
+msgid "Recent errors"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:131
+msgid "Log"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:146
+#: src/Kernel/Admin/Diagnostics.php:158
+msgid "Safe mode is on"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:146
+msgid "Set in wp-config.php. Storefront features are off until the constant is removed."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:152
+msgid "Safe mode is off"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:152
+msgid "No repeated errors, every feature runs."
+msgstr ""
+
+#. translators: 1: date and time, 2: where the errors happened
+#: src/Kernel/Admin/Diagnostics.php:163
+#, php-format
+msgid "Since %1$s after repeated errors in %2$s. Storefront features are off."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:172
+msgid "Turn it off"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:182
+#: src/Kernel/Admin/Diagnostics.php:315
+#: src/Kernel/Health/SiteHealth.php:132
+msgid "Debug logging"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:183
+msgid "Errors and warnings are always logged. Debug logging also records successful steps and switches itself off. Keys and card data are never written."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:191
+#: templates/cards.php:44
+#: templates/spend.php:50
+#: assets/dist/blocks.js:4
+#: assets/dist/blocks.js:6
+msgid "Apply"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:202
+msgid "Error digest"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:203
+msgid "One email a day when critical errors happen, nothing on quiet days."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:210
+msgid "Send the digest"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:229
+msgid "Errors and warnings of the plugin itself, the latest first."
+msgstr ""
+
+#. translators: %d: number of entries the list keeps.
+#: src/Kernel/Admin/Diagnostics.php:232
+#, php-format
+msgid "The list keeps the last %d, a repeat raises the count of its entry."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:245
+msgid "Safe mode is on, set in wp-config.php."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:251
+msgid "The plugin runs normally."
+msgstr ""
+
+#. translators: 1: date and time, 2: where the errors happened
+#: src/Kernel/Admin/Diagnostics.php:260
+#, php-format
+msgid "Safe mode is on since %1$s after repeated errors in %2$s. Storefront features are off."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:269
+msgid "Turn safe mode off"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:282
+msgid "Send one email a day when critical errors happen"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:285
+msgid "Send to"
+msgstr ""
+
+#. translators: %s: date and time
+#: src/Kernel/Admin/Diagnostics.php:302
+#: src/Kernel/Health/SiteHealth.php:118
+#, php-format
+msgid "On until %s"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:308
+#: src/Kernel/Health/SiteHealth.php:121
+#: src/Kernel/Health/SiteHealth.php:130
+msgid "Off"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:309
+msgid "On for 1 hour"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:310
+msgid "On for 24 hours"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:311
+msgid "On for 7 days"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:317
+#: src/Kernel/Health/SiteHealth.php:115
+msgid "On, set in wp-config.php"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:337
+msgid "No errors or warnings so far."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:354
+#: src/Kernel/Admin/Diagnostics.php:363
+msgid "Time"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:355
+#: src/Kernel/Admin/Diagnostics.php:364
+msgid "Level"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:357
+#: src/Kernel/Admin/Diagnostics.php:366
+msgid "Times"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:371
+msgid "Pages of recent errors"
+msgstr ""
+
+#. translators: 1: first entry on the page, 2: last entry on the page, 3: number of entries.
+#: src/Kernel/Admin/Diagnostics.php:375
+#, php-format
+msgid "Entries %1$d to %2$d of %3$d"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:392
+msgid "Clear the list"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:409
+msgid "The log is kept by WooCommerce."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:411
+msgid "Open WooCommerce logs"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:420
+msgid "The log is empty."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:433
+msgid "Day"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:439
+msgid "Show"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:483
+#: src/Kernel/Health/ErrorNotice.php:106
+msgid "You are not allowed to do this."
+msgstr ""
+
+#. translators: 1: plugin name, 2: technical error message
+#: src/Kernel/BootFailure.php:30
+#, php-format
+msgid "%1$s could not start and is switched off. The rest of the site keeps working. Error: %2$s"
+msgstr ""
+
+#. translators: 1: site name, 2: plugin name
+#: src/Kernel/Health/ErrorDigest.php:79
+#, php-format
+msgid "[%1$s] %2$s reported critical errors"
+msgstr ""
+
+#. translators: 1: plugin name, 2: number of errors, 3: list of errors, 4: link to the diagnostics screen
+#: src/Kernel/Health/ErrorDigest.php:86
+#, php-format
+msgid ""
+"%1$s logged %2$d critical error in the last day.\n"
+"\n"
+"%3$s\n"
+"\n"
+"Details and the log: %4$s"
+msgid_plural ""
+"%1$s logged %2$d critical errors in the last day.\n"
+"\n"
+"%3$s\n"
+"\n"
+"Details and the log: %4$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name, 2: number of errors, 3: latest error message
+#: src/Kernel/Health/ErrorNotice.php:79
+#, php-format
+msgid "%1$s logged %2$d error in the last 24 hours. Latest: %3$s"
+msgid_plural "%1$s logged %2$d errors in the last 24 hours. Latest: %3$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Kernel/Health/ErrorNotice.php:93
+#: src/Kernel/Health/ErrorNotice.php:126
+#: src/Kernel/Health/SiteHealth.php:98
+msgid "Open diagnostics"
+msgstr ""
+
+#: src/Kernel/Health/ErrorNotice.php:95
+msgid "Dismiss"
+msgstr ""
+
+#. translators: %s: plugin name
+#: src/Kernel/Health/ErrorNotice.php:119
+#, php-format
+msgid "%s is in safe mode after repeated errors. Its storefront features are off, the rest of the site works. Check the diagnostics, fix the cause and turn safe mode off."
+msgstr ""
+
+#: src/Kernel/Health/ErrorNotice.php:137
+msgid "Debug logging is on, set in wp-config.php."
+msgstr ""
+
+#. translators: %s: date and time
+#: src/Kernel/Health/ErrorNotice.php:141
+#, php-format
+msgid "Debug logging is on until %s."
+msgstr ""
+
+#. translators: %s: plugin name
+#: src/Kernel/Health/SiteHealth.php:69
+#, php-format
+msgid "%s reports no errors"
+msgstr ""
+
+#. translators: %s: plugin name
+#: src/Kernel/Health/SiteHealth.php:71
+#, php-format
+msgid "%s reported errors in the last 24 hours"
+msgstr ""
+
+#. translators: %s: plugin name
+#: src/Kernel/Health/SiteHealth.php:73
+#, php-format
+msgid "%s reported warnings in the last 24 hours"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:76
+msgid "The plugin keeps its own log of errors and warnings."
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:79
+msgid "Safe mode is on: storefront features are off until the cause is fixed and safe mode is turned off on the diagnostics screen."
+msgstr ""
+
+#. translators: %s: error message
+#: src/Kernel/Health/SiteHealth.php:85
+#, php-format
+msgid "Latest: %s"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:127
+msgid "Version"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:130
+msgid "On"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:134
+msgid "Log location"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:135
+msgid "WooCommerce logs"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:139
+msgid "Errors in the last 24 hours"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:143
+msgid "Latest warning or error"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:144
+msgid "None"
+msgstr ""
+
+#. translators: %d: number of days.
+#: src/Kernel/Privacy.php:47
+#, php-format
+msgid "The plugin keeps a technical log of errors and warnings so the store staff can fix problems. The log holds order and payment IDs, statuses and error codes. It does not hold names, email addresses, phone numbers, postal addresses, card numbers or API keys. Log entries are deleted after %d day."
+msgid_plural "The plugin keeps a technical log of errors and warnings so the store staff can fix problems. The log holds order and payment IDs, statuses and error codes. It does not hold names, email addresses, phone numbers, postal addresses, card numbers or API keys. Log entries are deleted after %d days."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: list of user roles.
+#: src/Kernel/Privacy.php:62
+#, php-format
+msgid "Only users with these roles can read the logs: %s."
+msgstr ""
+
+#: src/Requirements.php:78
+msgid "Plugin cannot be activated"
+msgstr ""
+
+#. translators: 1: plugin name, 2: comma separated list of requirements
+#: src/Requirements.php:104
+#, php-format
+msgid "%1$s is not running. It needs %2$s."
+msgstr ""
+
+#: templates/account.php:37
+msgid "The balance goes below zero when something is taken back after it has already been used, for example when a product is returned. You do not have to pay anything: the next purchases will cover it."
+msgstr ""
+
+#: templates/account.php:114
+msgid "Nothing here yet. Your purchases will show up in this list."
+msgstr ""
+
+#: templates/account.php:115
+msgid "Browse products"
+msgstr ""
+
+#. translators: %s: sum of money.
+#: templates/bought-cards.php:29
+#: templates/cards.php:30
+#: assets/dist/blocks.js:5
+#, php-format,js-format
+msgid "Left on the card: %s"
+msgstr ""
+
+#: templates/bought-cards.php:31
+msgid "The code was sent by email"
+msgstr ""
+
+#. translators: %s: email address.
+#: templates/bought-cards.php:33
+#, php-format
+msgid "The code was sent to %s"
+msgstr ""
+
+#: templates/card-fields.php:22
+msgid "Email of the recipient (optional)"
+msgstr ""
+
+#: templates/card-fields.php:24
+msgid "The code goes to this address as soon as the order is paid. Leave it empty to get the code yourself."
+msgstr ""
+
+#: templates/card-fields.php:27
+msgid "Message (optional)"
+msgstr ""
+
+#. translators: %s: name of the card.
+#: templates/cards.php:36
+#: assets/dist/blocks.js:6
+#, php-format,js-format
+msgid "Remove: %s"
+msgstr ""
+
+#. translators: %s: name of the card.
+#: templates/cards.php:36
+#: templates/spend.php:38
+#: assets/dist/blocks.js:3
+#: assets/dist/blocks.js:6
+msgid "Remove"
+msgstr ""
+
+#: templates/cards.php:40
+#: assets/dist/blocks.js:6
+msgid "Have a gift card?"
+msgstr ""
+
+#: templates/cards.php:40
+#: assets/dist/blocks.js:6
+msgid "Add another gift card"
+msgstr ""
+
+#: templates/cards.php:41
+#: assets/dist/blocks.js:6
+msgid "Code of the card"
+msgstr ""
+
+#. translators: 1: name of a person, 2: sum of money.
+#: templates/emails/fluko-rewards-card.php:32
+#: templates/emails/plain/fluko-rewards-card.php:29
+#, php-format
+msgid "%1$s has sent you a gift card with %2$s on it."
+msgstr ""
+
+#. translators: %s: sum of money.
+#: templates/emails/fluko-rewards-card.php:35
+#: templates/emails/plain/fluko-rewards-card.php:31
+#, php-format
+msgid "Here is your gift card with %s on it."
+msgstr ""
+
+#: templates/emails/fluko-rewards-card.php:46
+#: templates/emails/plain/fluko-rewards-card.php:38
+msgid "Your code"
+msgstr ""
+
+#: templates/emails/fluko-rewards-card.php:52
+#: templates/emails/plain/fluko-rewards-card.php:39
+msgid "Enter the code in the cart or at checkout. It pays for the products and the delivery, and what is left stays on the card for the next time."
+msgstr ""
+
+#: templates/emails/fluko-rewards-card.php:53
+#: templates/emails/plain/fluko-rewards-card.php:40
+msgid "Keep the code to yourself: anybody who has it can use the card."
+msgstr ""
+
+#: templates/emails/fluko-rewards-card.php:54
+#: templates/emails/plain/fluko-rewards-card.php:41
+msgid "Go to the store"
+msgstr ""
+
+#. translators: %s: customer first name.
+#: templates/emails/fluko-rewards.php:34
+#: templates/emails/plain/fluko-rewards.php:26
+#, php-format
+msgid "Hi %s,"
+msgstr ""
+
+#. translators: %s: customer first name.
+#: templates/emails/fluko-rewards.php:36
+#: templates/emails/plain/fluko-rewards.php:26
+msgid "Hi,"
+msgstr ""
+
+#: templates/emails/fluko-rewards.php:47
+#: templates/emails/plain/fluko-rewards.php:33
+msgid "Last day"
+msgstr ""
+
+#: templates/emails/fluko-rewards.php:61
+#: templates/emails/plain/fluko-rewards.php:40
+msgid "See the history in your account"
+msgstr ""
+
+#. translators: 1: the name of the bonuses, for example "Bonuses" or "Cashback", 2: number.
+#: templates/spend.php:27
+#: assets/dist/blocks.js:2
+#, php-format,js-format
+msgid "%1$s on your account: %2$s"
+msgstr ""
+
+#. translators: %s: number of bonuses.
+#: templates/spend.php:35
+#: assets/dist/blocks.js:3
+#, php-format,js-format
+msgid "Used on this order: %s"
+msgstr ""
+
+#. translators: %s: number of bonuses.
+#: templates/spend.php:44
+#: assets/dist/blocks.js:4
+#, php-format,js-format
+msgid "Use up to %s"
+msgstr ""
+
+#: assets/dist/blocks.js:1
+msgid "The change was not saved. Please try again."
+msgstr ""

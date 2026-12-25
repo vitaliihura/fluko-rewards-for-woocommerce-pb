@@ -1,0 +1,13 @@
+<wpml-config>
+    <custom-fields>
+        <custom-field action="copy">_fluko_rewards_rule</custom-field>
+    </custom-fields>
+    <custom-term-fields>
+        <custom-term-field action="copy">fluko_rewards_rule</custom-term-field>
+    </custom-term-fields>
+    <admin-texts>
+        <key name="fluko_rewards_options">
+            <key name="name" />
+        </key>
+    </admin-texts>
+</wpml-config>

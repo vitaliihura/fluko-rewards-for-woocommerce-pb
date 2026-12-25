@@ -1,0 +1,187 @@
+// The bonus field takes fonts, colours and controls from the theme. Selectors
+// sit in :where(), so any theme rule wins without !important.
+:where(.fluko-rewards-spend) {
+    box-sizing: border-box;
+    margin: 0 0 1em;
+    padding: 1em;
+    color: inherit;
+    text-align: start;
+    border: 1px solid color-mix(in srgb, currentcolor 18%, transparent);
+    border-radius: 4px;
+}
+
+// Neve puts the checkout button into a flex row, the fields above it would
+// become narrow columns of that row.
+:where(.wc-proceed-to-checkout:has(> .fluko-rewards-spend)) {
+    flex-wrap: wrap;
+}
+
+:where(.wc-proceed-to-checkout > .fluko-rewards-spend) {
+    flex: 1 1 100%;
+}
+
+// In the blocks the summary draws its own lines and side paddings.
+:where(.wc-block-components-totals-wrapper.fluko-rewards-spend) {
+    margin: 0;
+    padding-inline: 0;
+    border-width: 0;
+    border-radius: 0;
+}
+
+// The summary of the Checkout block has a frame, its rows keep 16px from it.
+// Without :where(): WooCommerce resets the padding here with two classes.
+.wp-block-woocommerce-checkout-order-summary-block
+    .wc-block-components-totals-wrapper.fluko-rewards-spend {
+    padding-inline: 16px;
+}
+
+:where(.fluko-rewards-spend[aria-busy="true"]) {
+    opacity: 0.6;
+}
+
+:where(.fluko-rewards-spend__title) {
+    margin: 0 0 0.5em;
+    font-weight: 600;
+}
+
+:where(.fluko-rewards-spend__label) {
+    display: block;
+    margin: 0 0 0.35em;
+    font-size: 0.9em;
+}
+
+:where(.fluko-rewards-spend__row) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em;
+    align-items: center;
+}
+
+:where(.fluko-rewards-spend__used) {
+    flex: 1 1 auto;
+}
+
+// Block themes leave classic text inputs without any style.
+:where(input.fluko-rewards-spend__input, textarea.fluko-rewards-spend__input) {
+    box-sizing: border-box;
+    padding: 0.6em 0.75em;
+    font: inherit;
+    color: inherit;
+    background: transparent;
+    border: 1px solid color-mix(in srgb, currentcolor 50%, transparent);
+    border-radius: 4px;
+}
+
+:where(.fluko-rewards-spend__remove) {
+    min-height: 2em;
+    padding: 0.25em 0;
+    font: inherit;
+    color: inherit;
+    text-decoration: underline;
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+
+// Two classes: themes give text inputs the full width with a plain class.
+.fluko-rewards-spend .fluko-rewards-spend__input {
+    flex: 1 1 8em;
+    width: auto;
+    min-width: 0;
+    margin: 0;
+}
+
+.fluko-rewards-spend .fluko-rewards-spend__button {
+    float: none;
+    flex: 0 0 auto;
+    width: auto;
+    margin: 0;
+}
+
+:where(.fluko-rewards-spend__message) {
+    margin: 0.5em 0 0;
+    font-size: 0.9em;
+}
+
+// Not display: none, or screen readers miss the message when it comes.
+:where(.fluko-rewards-spend__message:empty) {
+    margin: 0;
+}
+
+:where(.fluko-rewards-cards__card) {
+    margin: 0 0 0.5em;
+}
+
+:where(.fluko-rewards-cards__left) {
+    display: block;
+}
+
+:where(.fluko-rewards-cards__summary) {
+    padding: 0.25em 0;
+    cursor: pointer;
+}
+
+:where(.fluko-rewards-cards__more[open] .fluko-rewards-cards__summary) {
+    margin: 0 0 0.5em;
+}
+
+:where(.fluko-rewards-card-fields) {
+    flex: 1 0 100%;
+    margin: 0 0 1em;
+}
+
+:where(.fluko-rewards-card-fields__field) {
+    display: grid;
+    gap: 0.35em;
+    margin: 0 0 1em;
+}
+
+:where(.fluko-rewards-earn) {
+    flex: 1 0 100%;
+    margin: 0 0 1em;
+    text-align: start;
+}
+
+// The theme may give the line a display of its own.
+.fluko-rewards-earn[hidden] {
+    display: none;
+}
+
+:where(.fluko-rewards-earn__text) {
+    font-weight: 600;
+}
+
+:where(.fluko-rewards-earn__hint) {
+    display: block;
+    margin: 0.25em 0 0;
+    font-size: 0.85em;
+    font-weight: 400;
+}
+
+// The row keeps 16px from the frame by itself, the note under it does not.
+.wp-block-woocommerce-checkout-order-summary-block
+    .fluko-rewards-earn-block
+    .fluko-rewards-earn__hint {
+    padding-inline: 16px;
+}
+
+:where(.fluko-rewards-account__balance) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25em 0.75em;
+    align-items: baseline;
+}
+
+:where(.fluko-rewards-account__balance strong) {
+    font-size: 1.75em;
+    line-height: 1.2;
+}
+
+:where(.fluko-rewards-account__table) {
+    width: 100%;
+}
+
+:where(.fluko-rewards-account__pages) {
+    display: flex;
+    gap: 0.5em;
+}
